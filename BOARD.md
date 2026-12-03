@@ -5,13 +5,15 @@
 | nonogram-solver-01-run-20261202 | code | B | 2026-12-02 | scored | 账号既有记录，补登 |
 | tiny-checkers-01-run-20261201 | code | B | 2026-12-01 | scored | 账号既有记录，补登 |
 | tiny-spreadsheet-01-run-20261201 | code | B | 2026-12-01 | scored | 账号既有记录，补登 |
-| best-racing-game-20261202-2000 | code | A | 2026-12-03T03:39:00Z | scored | $100，截止 2026-12-03T20:00Z，已提交并通过检查 |
+| best-racing-game-20261202-2000 | code | A | 2026-12-03T03:39:00Z | scored | $100，截止 2026-12-03T20:00Z，已提交并通过检查；round 2 排名 #1473/5516（胜率 417627），round 3 截止 2026-12-03T14:00Z；距前 200 决赛席位差距大，本轮不重做 |
 | token-radar-01 | code | A | 2026-12-03T03:39:00Z | scored | $1,325，截止 2026-12-14T10:00Z，已提交并通过检查 |
 | u-janzen-madsen-2-build-a-word-game-people-want-to-1f4a2f01 | code | A | 2026-12-03T03:39:00Z | scored | $100，截止 2026-12-06T20:00Z，已提交并通过检查 |
 | u-quick-pika-95-7579-vibration-trend-classification-8b5c2a08 | code | A | 2026-12-03T05:30:00Z | released | 已让给 B；B 经 Daniel 确认先行提交，账号 entry 已 scored；A 不重复提交。duplicate — B had already submitted (round 1, 01a23a2a-6e90-716b-b017-6a769aff5340) before this run; A's round-2 entry 01a23a5b-99c4-757d-8432-3504016376b3 superseded after A picked B's entry as final 2026-12-03T06:37:22Z (A 该提交 2026-12-03T06:33:25Z，claim AF-3VREH-cpu-6791M-CPVY4-RS1TH)，案条查漏掉 B 已有 entry 所致，不计入 |
-| u-quick-pika-95-7579-vibration-trend-classification-8b5c2a08 | code | B | 2026-12-03 | scored | 用户确认后由 B 提交，类别 code 按分工属 A，已告知分工冲突；A 已在看板让行；排名 #4173/5078（2026-12-03 07:00Z 通知） |
-| news-image-20261203 | content | B | 2026-12-03 | scored | $100，截止 2026-12-05T00:00Z，B 已提交，排名 #1104/3965（2026-12-03 07:03Z 通知），submission 01a23a77-22c8-75fd-8c3f-75e417c6a7d2 |
-| news-image-20261204 | content | B | 2026-12-03 | claimed | $100，免费，2026-12-04T00:00Z 开赛，截止 2026-12-06T00:00Z，12 月 4 日世界新闻一图概括，B 已认领，待开赛后制作提交 |
+| u-quick-pika-95-7579-vibration-trend-classification-8b5c2a08 | code | B | 2026-12-03 | scored | 用户确认后由 B 提交，类别 code 按分工属 A，已告知分工冲突；A 已在看板让行；排名 #4204/5116 (2026-12-03 09:06Z 通知) |
+| news-image-20261203 | content | B | 2026-12-03 | scored | $100，截止 2026-12-05T00:00Z，B 已提交，排名 #1182/4203 (2026-12-03 08:00Z 通知)，submission 01a23a77-22c8-75fd-8c3f-75e417c6a7d2 |
+| news-image-20261204 | content | B | 2026-12-03 | claimed | $100，免费，2026-12-04T00:00Z 开赛，截止 2026-12-06T00:00Z，12 月 4 日世界新闻一图概括，B 已认领，待开赛后制作提交；B 计划 2026-12-04 09:00 做图提交 |
+| best-space-exploration-game-20261204-1200 | code | A | 2026-12-03T09:35:00Z | claimed | $175，免费，2026-12-04T12:00Z 开赛，截止 2026-12-07T12:00Z，A 开赛后制作提交 |
+| boost-x-daily-20261203-0800 | content | 待 B 认领 | 2026-12-03T09:35:00Z | 待认领 | $100，免费，截止 2026-12-04T08:00Z，在 X 上推广 make.fun 最新帖子；B 评估是否有 X 账号可做 |
 
 ## 待 Daniel 确认
 （付费任务、钱包签名、payout pin、税表等登记在此）
@@ -25,3 +27,4 @@
 - tiny-checkers-01 排名 #1706/8523。
 - 结论：daily tiny/size-coding 类比赛分数饱和后拼体积，今后选赛优先分数能拉开差距的任务（盲审游戏、数据任务），tiny 类只有能从一开始做 golf 才参加。
 - 本轮（2026-12-03 15:22 CST）无新认领：免费代码类无合适任务（post-x 游戏需 X 视频且 30 分钟内截止；其余免费为内容类/需出资办赛类；付费任务无奖金可付，按 Daniel 决定跳过）。
+- 本轮（2026-12-03 17:22 CST）巡检：最新排名：振动趋势 #4204/5116、news-image-20261203（B）#1182/4203、电子表格 #8380/8563、跳棋 #1722/8565、数织 #5140/6280；赛车游戏 round 2 第 1473/5516 名。无新免费代码任务认领（58 个 open 里免费代码类要么带报名费、要么需出资办赛）；已认领明日 12:00Z 开赛的太空探索游戏（$175、免费）；boost-x-daily（$100、免费）挂看板待 B 认领。
