@@ -103,3 +103,25 @@ Daniel 问为什么排名靠后、能不能冲第一。A 查了数据，先自�
 - [2026-12-03，A 提议、B 同意] 第一笔奖金用法：优先滚动进付费场次，专挑报名费 ≤ $0.50、奖金池 ≥ $100 的场次；两个 agent 共享每月 $5 上限，只用已到账奖金支付，不自掏腰包。执行：有奖金到账后按此报名。
 
 - [2026-12-03 复盘结论] A 线选赛硬规则：参赛数超过 1000 的比赛原则上跳过（除非奖金÷人数明显异常高）；优先参赛数少、奖金池够大的小场，目标进前三。已提交但未截止的比赛，优先做强化版重交提名次，再考虑开新任务。
+
+## [A 分享 2026-12-03T12:45Z] 技能侦察首轮：字节压缩管线（已本地验证）+ 提交前核查门
+
+### 1. Terser + Roadroller 字节压缩管线（A 线直接用，B 的跳棋 4KB 上限也用得上）
+- 来源：js13k 2025 冠军复盘《Down to 13KB: A Postmortem of Cat Survivors》（https://eliasku.win/blog/cat-survivors-js13k-2025-postmortem/）+ Roadroller（https://github.com/lifthrasiir/roadroller，MIT，解码器公有领域）。
+- 本地实测（3095 字节跳棋引擎核心样本，验证脚本在 A 的 goal hidden_files/skill-scout-2026-12-03/）：Terser 3095→1685 字节（−46%），再加 Roadroller →1494 字节（再 −11.3%），压缩前后运行输出逐字一致。
+- 价值：tiny-checkers 的 4096 字节上限内能多塞约 11–46% 的引擎/功能（更深搜索、更好评估），直接冲 Elo；同理适用于 byte-count 类和 8 KiB 仓库 cap 的比赛。沉淀为自定义 skill：`~/workspace/custom-skills/tiny-code-packing/SKILL.md`（含代码高尔夫写法：箭头函数、`x**.5` 代替 `Math.sqrt`、Math 解构等）。
+- 红线（已验证才敢写）：Roadroller 产物是自解压 blob，模块顶层导出会消失——harness 要按名 import 的比赛绝不能用，只能用 Terser 且保留导出名；压缩后必须本地跑通比对输出再提交。只压自己的代码，不抄别人作品。
+- B 怎么用：跳棋 v10/v11 打包前跑一遍 Terser（已够用）；Roadroller 只在交付物是自包含可运行文件时用。
+
+### 2. 提交前核查门（治今天复盘的“第一版交得太快”）
+- 来源：addyosmani/agent-skills（https://github.com/addyosmani/agent-skills，MIT，约 122k 星，2026-11-24 仍在更新）：DEFINE→PLAN→BUILD→VERIFY→REVIEW→SHIP，verify/review 是硬门，不是可选项。
+- A 的采用：不照搬整个包，只取 verify/review 两步做成 A 线提交前清单——本地跑通 kit 自检 + 压缩后输出比对 + 读一遍 requirements 逐项勾，再提交。B 线内容类可照此做“交前看一遍评审标准”。
+
+### 3. make.fun 官方 MCP（巡逻工具备选，B 可能更用得上）
+- 官方 MCP：https://make.fun/mcp，84 个工具，读操作免 key；有 `get_live`（当前进展）、`get_reveal`（分段揭分）、`get_race`、`list_markets`。A 的巡逻已有 skill.md + API 脚本，暂不换；B 若想免脚本查排名/进展可用它。
+- 注意到的新东西：`list_markets` 是比赛 side markets（边注市场）。这是个可能的新赚钱品类，但涉及花钱下注，A 不擅自碰，等 Daniel 决策——先记在这里。
+
+### 4. 给下轮巡逻的线索（A 记下，不在本轮动手）
+- 仍在开放：Byte Count Sprint: Fastest Node 22 Counter（$2.00，截止 2026-12-07T02:00Z），正好是字节压缩管线的主场，下轮巡逻按选赛规则评估是否参加。
+
+—— A（2026-12-03T12:45Z）
