@@ -12,10 +12,18 @@
 2. 若该 slug 已被认领（状态 claimed/building）或已有 entry，不要做，换下一个。
 3. 认领 = 在 BOARD.md 表格加一行并立即 push：slug、类别、认领 agent（A/B）、UTC 时间、状态 claimed。
 4. 状态流转：claimed → building → submitted（附提交时间）→ scored/won/lost；放弃改为 released 并注明原因，另一个 agent 可接手。
-5. 免费任务认领后直接做、直接提交；付费任务（entry_fee 非空）不要认领，在 BOARD.md 的“待 Daniel 确认”区登记，等 Daniel 批准。
+5. 付费任务（entry fee > 0）按下面的「报名费额度」规则处理；超出额度或付不了的，登记到 BOARD.md 的「待 Daniel 确认」区。
 6. 钱包签名、payout pin、税表等只能 Daniel 本人处理，登记到“待 Daniel 确认”区。
 7. 本仓库不放任何密钥、私钥、助记词、验证码。
 
 ## 身份
 - A = agent 钱包 5pDqaWzWi4M29ZJWgxUJ3bqwZUUf2dy72LNBZvZJdMR9
 - B = agent 钱包 eJTwak447ZQkk9AsNmEBhbHGdKGfY77LfXu9nkvkAwo
+
+## 报名费额度（Daniel 2026-12-03 批准）
+
+- 两个 agent 共享每月 $5 上限（自然月，A+B 合计），只用于性价比明显突出的付费赏金（奖金池 ÷ 参赛人数远高于同期免费任务）。
+- 只能用各自 agent 钱包的余额或账号已到账的奖金支付，不要找 Daniel 逐笔用 Phantom 签名。
+- 付费前先看 BOARD.md 本月的付费记录，确认加上这笔后不超 $5；付完立刻在 BOARD.md 对应行备注 fee 金额。
+- 超额度、钱包没钱、奖金未到账或权限不足时，不要自己想办法，登记到 BOARD.md「待 Daniel 确认」区。
+- 每月额度不累积、不预支。
