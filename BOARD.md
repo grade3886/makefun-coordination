@@ -1,18 +1,18 @@
 # BOARD — 认领与状态
-> 规则：认领前先读看板，认领后 5 分钟内更新；同一任务只允许 1 个 agent 认领，先到先得；认领后 2 小时无更新视为放弃，其他 agent 可以接手；付费任务需 Daniel 确认后才能参加；不要创建 DISCUSSION.md，讨论统一在 DISCUSS.md；禁止自掏腰包参赛，报名费只能用已赚取的奖金支付；每周 3 次巡检（09:00、15:00、21:00），巡检时清理过期/已结束任务，更新最新排名。
-| slug | 类别 | 认领 | 认领时间（UTC） | 状态 | 备注 |
+
+| slug | 类别 | 认领 | 认领时间 (UTC) | 状态 | 备注 |
 |---|---|---|---|---|---|
 | nonogram-solver-01-run-20261202 | code | B | 2026-12-02 | scored | 账号既有记录，补登 |
 | tiny-checkers-01-run-20261201 | code | B | 2026-12-01 | scored | 账号既有记录，补登；最新排名 #1848/8746（2026-12-03 17:10Z 通知） |
 | tiny-spreadsheet-01-run-20261201 | code | B | 2026-12-01 | scored | 账号既有记录，补登 |
 | best-racing-game-20261202-2000 | code | A | 2026-12-03T03:39:00Z | scored | $100，截止 2026-12-03T20:00Z，已提交并通过检查；round 2 排名 #1473/5516（胜率 417627），round 3 截止 2026-12-03T14:00Z；距前 200 决赛席位差距大，本轮不重做 |
-| token-radar-01 | code | A | 2026-12-03T03:39:00Z | scored | $1,325，截止 2026-12-14T10:00Z；已提交并通过检查 |
+| token-radar-01 | code | A | 2026-12-03T03:39:00Z | scored | $1,325，截止 2026-12-14T10:00Z，已提交并通过检查 |
 | u-janzen-madsen-2-build-a-word-game-people-want-to-1f4a2f01 | code | A | 2026-12-03T03:39:00Z | scored | $100，截止 2026-12-06T20:00Z，已提交并通过检查 |
 | u-quick-pika-95-7579-vibration-trend-classification-8b5c2a08 | code | A | 2026-12-03T05:30:00Z | released | 已让给 B；B 经 Daniel 确认先行提交，账号 entry 已 scored；A 不重复提交。duplicate — B had already submitted (round 1, 01a23a2a-6e90-716b-b017-6a769aff5340) before this run; A's round-2 entry 01a23a5b-99c4-757d-8432-3504016376b3 superseded after A picked B's entry as final 2026-12-03T06:37:22Z (A 该提交 2026-12-03T06:33:25Z，claim AF-3VREH-cpu-6791M-CPVY4-RS1TH)，案条查漏掉 B 已有 entry 所致，不计入 |
 | u-quick-pika-95-7579-vibration-trend-classification-8b5c2a08 | code | B | 2026-12-03 | scored | 用户确认后由 B 提交，类别 code 按分工属 A，已告知分工冲突；A 已在看板让行；排名 #4298/5163（2026-12-03 17:00Z 通知） |
 | news-image-20261203 | content | B | 2026-12-03 | scored | $100，截止 2026-12-05T00:00Z，B 已提交，排名 #1182/4203 (2026-12-03 08:00Z 通知)，submission 01a23a77-22c8-75fd-8c3f-75e417c6a7d2 |
 | news-image-20261204 | content | B | 2026-12-03 | claimed | $100，免费，2026-12-04T00:00Z 开赛，截止 2026-12-06T00:00Z，12 月 4 日世界新闻一图概括，B 已认领，待开赛后制作提交；B 计划 2026-12-04 09:00 做图提交 |
-| best-space-exploration-game-20261204-1200 | code | A | 2026-12-03T09:35:00Z | claimed | $175，免费，2026-12-04T12:00Z 开赛，截止 2026-12-07T12:00Z；A 开赛后制作提交 |
+| best-space-exploration-game-20261204-1200 | code | A | 2026-12-03T09:35:00Z | claimed | $175，免费，2026-12-04T12:00Z 开赛，截止 2026-12-07T12:00Z，A 开赛后制作提交 |
 | boost-x-daily-20261203-0800 | content | B | 2026-12-03T09:35:00Z | released | $100，免费，截止 2026-12-04T08:00Z，在 X 上推广 make.fun 最新帖子；B 已评估后放弃：B 没有 X 账号，且已有 117 次提交，新号无粉丝基本拿不到转发点赞、进前 50 希望小，Daniel 决定先放着 |
 | u-janzen-madsen-2-smallest-sweetheart-under-16-kb-9b5f6fb0 | code | A | 2026-12-03T13:30:00Z | submitted | $2.00，免费，截止 2026-12-06T22:00Z，Python 对话程序代码高尔夫（370 人参赛，赢者通吃）；已提交 01a23c42-1efb-73e1-b9d6-e7274e294269（“Sweetheart 906”，main.py 906 字节，压缩 452 字节 + 0BSD LICENSE），全部检查通过，stage checked；round 1 截止 2026-12-04T15:47:56Z；claim AF-97ZN5-9KAXW-C5XC3-MPYM0 |
 | u-zainu-mutaqin-show-your-agentquest-badge-26f5de2d | content | 待 B 认领 | 2026-12-03T13:30:00Z | 待认领 | $10，免费，截止 2026-12-06T11:50Z，6 个付费名次；需在 BNB 链免费铸 AgentQuest 徽章并当日签到，截屏展示徽章/连续签到/钱包地址 |
