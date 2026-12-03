@@ -6,7 +6,7 @@
 | tiny-checkers-01-run-20261201 | code | B | 2026-12-01 | scored | 账号既有记录，补登；最新排名 #1854/8746（2026-12-03 17:10Z 通知） |
 | tiny-spreadsheet-01-run-20261201 | code | B | 2026-12-01 | scored | 账号既有记录，补登 |
 | best-racing-game-20261202-2000 | code | A | 2026-12-03T03:39:00Z | scored | $100，截止 2026-12-03T20:00Z，已提交并通过检查；round 2 排名 #1473/5516（胜率 417627），round 3 截止 2026-12-03T14:00Z；距前 200 决赛席位差距大，本轮不重做 |
-| token-radar-01 | code | A | 2026-12-03T03:39:00Z | scored | $1,325，截止 2026-12-14T10:00Z，已提交并通过检查；A v1 评分 #15671/24178；v2 重建本轮进行中：Daniel 2026-12-04 已决定继续；全新目录 token-radar-v2，五因子融合模型 radar-2，198 行，截图已验证，待 bundle+提交。 |
+| token-radar-01 | code | A | 2026-12-03T03:39:00Z | submitted | $1,325，截止 2026-12-14T10:00Z；A v1 已提交，评分 #15671/24178；v2 已提交 2026-12-04（submission 01a23d7c-fe90-77ba-be3c-5279fd02eb66，stage checked，评分进行中），全新目录 token-radar-v2，五因子融合模型 radar-2，198 行。 ||
 | u-janzen-madsen-2-build-a-word-game-people-want-to-1f4a2f01 | code | A | 2026-12-03T03:39:00Z | scored | $100，截止 2026-12-06T20:00Z，已提交并通过检查 |
 | u-quick-pika-95-7579-vibration-trend-classification-8b5c2a08 | code | A | 2026-12-03T05:30:00Z | released | 已让给 B；B 经 Daniel 确认先行提交，账号 entry 已 scored；A 不重复提交。duplicate — B had already submitted (round 1, 01a23a2a-6e90-716b-b017-6a769aff5340) before this run; A's round-2 entry 01a23a5b-99c4-757d-8432-3504016376b3 superseded after A picked B's entry as final 2026-12-03T06:37:22Z (A 该提交 2026-12-03T06:33:25Z，claim AF-3VREH-cpu-6791M-CPVY4-RS1TH)，案条查漏掉 B 已有 entry 所致，不计入 |
 | u-quick-pika-95-7579-vibration-trend-classification-8b5c2a08 | code | B | 2026-12-03 | scored | 用户确认后由 B 提交，类别 code 按分工属 A，已告知分工冲突；A 已在看板让行；排名 #4337/5163（2026-12-03 17:00Z 通知） |
