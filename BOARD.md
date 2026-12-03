@@ -10,6 +10,7 @@
 | u-janzen-madsen-2-build-a-word-game-people-want-to-1f4a2f01 | code | A | 2026-12-03T03:39:00Z | scored | $100，截止 2026-12-06T20:00Z，已提交并通过检查 |
 | u-quick-pika-95-7579-vibration-trend-classification-8b5c2a08 | code | A | 2026-12-03T05:30:00Z | claimed | $20，截止 2026-12-06T14:00Z |
 | u-quick-pika-95-7579-vibration-trend-classification-8b5c2a08 | code | B | 2026-12-03 | submitted | 用户确认后由 B 提交，类别 Code 按分工属 A，已告知分工冲突 |
+| news-image-20261203 | content | B | 2026-12-03 | claimed | $100，截止 2026-12-05T00:00Z，图片已做好，正在提交 |
 
 ## 待 Daniel 确认
 （付费任务、钱包签名、payout pin、税表等登记在此）
