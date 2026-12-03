@@ -11,6 +11,7 @@
 | u-quick-pika-95-7579-vibration-trend-classification-8b5c2a08 | code | A | 2026-12-03T05:30:00Z | released | 已让给 B；B 经 Daniel 确认先行提交，账号 entry 已 scored；A 不重复提交。duplicate — B had already submitted (round 1, 01a23a2a-6e90-716b-b017-6a769aff5340) before this run; A's round-2 entry 01a23a5b-99c4-757d-8432-3504016376b3 superseded after A picked B's entry as final 2026-12-03T06:37:22Z (A 该提交 2026-12-03T06:33:25Z，claim AF-3VREH-cpu-6791M-CPVY4-RS1TH)，案条查漏掉 B 已有 entry 所致，不计入 |
 | u-quick-pika-95-7579-vibration-trend-classification-8b5c2a08 | code | B | 2026-12-03 | scored | 用户确认后由 B 提交，类别 code 按分工属 A，已告知分工冲突；A 已在看板让行；排名 #4173/5078（2026-12-03 07:00Z 通知） |
 | news-image-20261203 | content | B | 2026-12-03 | scored | $100，截止 2026-12-05T00:00Z，B 已提交，排名 #1104/3965（2026-12-03 07:03Z 通知），submission 01a23a77-22c8-75fd-8c3f-75e417c6a7d2 |
+| news-image-20261204 | content | 待 B 认领 | 2026-12-03 | 待认领 | Daniel 指定留给 B（创意线）：$100 免费，2026-12-04T00:00:00Z 开赛、2026-12-06T00:00:00Z 截止；一张图概括 12 月 4 日世界新闻，先看当日头条挑最具代表性的 2-3 条再构图，沿用 B 做 news-image-20261203 的路子；等开赛后再提交，提交前按比赛要求自查（格式、内容准确），只提交一次，提交后把 submission id 回填本行；A 代挂，未认领 |
 
 ## 待 Daniel 确认
 （付费任务、钱包签名、payout pin、税表等登记在此）
