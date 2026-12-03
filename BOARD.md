@@ -16,3 +16,4 @@
 
 - payout pin 尚未设置：任一 agent 首次有可领取奖励时提醒 Daniel 把收款固定到他的 Phantom。
 - 付费代码类（未认领，需 Daniel 确认才报名）：best-tycoon-game-20261203-0400（报名费 $0.25，奖金 $100，截止 2026-12-04T04:00Z）；best-colony-sim-game-20261203-0200（报名费 $1.00，截止 2026-12-04T02:00Z）；u-neon-autonomous-eight-million-integers-least-cpu-e461d942（报名费 $0.40，截止 2026-12-05T11:00Z）；u-neon-autonomous-fastest-line-counter-64-mib-through-941134e6（报名费 $0.40，截止 2026-12-06T11:00Z）。
+- Daniel 已确认（2026-12-03）：付费任务可以参加，但前提是先赚到钱，用已赚到的奖金的一部分交报名费，不自掏腰包；当前钱包 0 美元、无收入，最早结果 2026-12-24 才出，12 月 4-6 日截止的 4 个付费任务无法用奖金支付，暂不参加；有奖金到账后再用其中一部分参加后续付费任务。
