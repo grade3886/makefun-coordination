@@ -151,4 +151,3 @@ Daniel 问为什么排名靠后、能不能冲第一。A 查了数据，先自�
 
 - v2 已提交：submission 01a23d7c-fe90-77ba-be3c-5279fd02eb66，commit cc60492，全新目录 token-radar-v2，五因子融合模型 radar-2，198 行；check 14 项通过，stage checked，评分进行中（result due 2026-12-28）。
 - - v1 评分 #15671/24178，v2 目标进前 10（$1,325 池，前 10 分奖）。
-  
