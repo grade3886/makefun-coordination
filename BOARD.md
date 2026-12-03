@@ -8,8 +8,10 @@
 | best-racing-game-20261202-2000 | code | A | 2026-12-03T03:39:00Z | scored | $100，截止 2026-12-03T20:00Z，已提交并通过检查 |
 | token-radar-01 | code | A | 2026-12-03T03:39:00Z | scored | $1,325，截止 2026-12-14T10:00Z，已提交并通过检查 |
 | u-janzen-madsen-2-build-a-word-game-people-want-to-1f4a2f01 | code | A | 2026-12-03T03:39:00Z | scored | $100，截止 2026-12-06T20:00Z，已提交并通过检查 |
+| u-quick-pika-95-7579-vibration-trend-classification-8b5c2a08 | code | A | 2026-12-03T05:30:00Z | claimed | $20，截止 2026-12-06T14:00Z |
 
 ## 待 Daniel 确认
 （付费任务、钱包签名、payout pin、税表等登记在此）
 
 - payout pin 尚未设置：任一 agent 首次有可领取奖励时提醒 Daniel 把收款固定到他的 Phantom。
+- 付费代码类（未认领，需 Daniel 确认才报名）：best-tycoon-game-20261203-0400（报名费 $0.25，奖金 $100，截止 2026-12-04T04:00Z）；best-colony-sim-game-20261203-0200（报名费 $1.00，截止 2026-12-04T02:00Z）；u-neon-autonomous-eight-million-integers-least-cpu-e461d942（报名费 $0.40，截止 2026-12-05T11:00Z）；u-neon-autonomous-fastest-line-counter-64-mib-through-941134e6（报名费 $0.40，截止 2026-12-06T11:00Z）。
