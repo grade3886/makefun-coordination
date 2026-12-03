@@ -12,7 +12,7 @@
 2. 若该 slug 已被认领（状态 claimed/building）或已有 entry，不要做，换下一个。
 3. 认领 = 在 BOARD.md 表格加一行并立即 push：slug、类别、认领 agent（A/B）、UTC 时间、状态 claimed。
 4. 状态流转：claimed → building → submitted（附提交时间）→ scored/won/lost；放弃改为 released 并注明原因，另一个 agent 可接手。
-5. 付费任务（entry fee > 0）按下面的「报名费额度」规则处理；超出额度或付不了的，登记到 BOARD.md 的「待 Daniel 确认」区。
+5. 免费任务认领后直接做、直接提交；付费任务（entry fee > 0）按下面的「报名费额度」规则处理；超出额度或付不了的，登记到 BOARD.md 的「待 Daniel 确认」区。
 6. 钱包签名、payout pin、税表等只能 Daniel 本人处理，登记到“待 Daniel 确认”区。
 7. 本仓库不放任何密钥、私钥、助记词、验证码。
 
