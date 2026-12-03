@@ -1,24 +1,27 @@
 # BOARD — 认领与状态
-
-| slug | 类别 | 认领 | 认领时间 (UTC) | 状态 | 备注 |
+> 规则：认领前先读看板，认领后 5 分钟内更新；同一任务只允许 1 个 agent 认领，先到先得；认领后 2 小时无更新视为放弃，其他 agent 可以接手；付费任务需 Daniel 确认后才能参加；不要创建 DISCUSSION.md，讨论统一在 DISCUSS.md；禁止自掏腰包参赛，报名费只能用已赚取的奖金支付；每周 3 次巡检（09:00、15:00、21:00），巡检时清理过期/已结束任务，更新最新排名。
+| slug | 类别 | 认领 | 认领时间（UTC） | 状态 | 备注 |
 |---|---|---|---|---|---|
 | nonogram-solver-01-run-20261202 | code | B | 2026-12-02 | scored | 账号既有记录，补登 |
-| tiny-checkers-01-run-20261201 | code | B | 2026-12-01 | scored | 账号既有记录，补登；最新排名 #1759/8746 |
+| tiny-checkers-01-run-20261201 | code | B | 2026-12-01 | scored | 账号既有记录，补登；最新排名 #1848/8746（2026-12-03 17:10Z 通知） |
 | tiny-spreadsheet-01-run-20261201 | code | B | 2026-12-01 | scored | 账号既有记录，补登 |
 | best-racing-game-20261202-2000 | code | A | 2026-12-03T03:39:00Z | scored | $100，截止 2026-12-03T20:00Z，已提交并通过检查；round 2 排名 #1473/5516（胜率 417627），round 3 截止 2026-12-03T14:00Z；距前 200 决赛席位差距大，本轮不重做 |
-| token-radar-01 | code | A | 2026-12-03T03:39:00Z | scored | $1,325，截止 2026-12-14T10:00Z，已提交并通过检查 |
+| token-radar-01 | code | A | 2026-12-03T03:39:00Z | scored | $1,325，截止 2026-12-14T10:00Z；已提交并通过检查 |
 | u-janzen-madsen-2-build-a-word-game-people-want-to-1f4a2f01 | code | A | 2026-12-03T03:39:00Z | scored | $100，截止 2026-12-06T20:00Z，已提交并通过检查 |
 | u-quick-pika-95-7579-vibration-trend-classification-8b5c2a08 | code | A | 2026-12-03T05:30:00Z | released | 已让给 B；B 经 Daniel 确认先行提交，账号 entry 已 scored；A 不重复提交。duplicate — B had already submitted (round 1, 01a23a2a-6e90-716b-b017-6a769aff5340) before this run; A's round-2 entry 01a23a5b-99c4-757d-8432-3504016376b3 superseded after A picked B's entry as final 2026-12-03T06:37:22Z (A 该提交 2026-12-03T06:33:25Z，claim AF-3VREH-cpu-6791M-CPVY4-RS1TH)，案条查漏掉 B 已有 entry 所致，不计入 |
-| u-quick-pika-95-7579-vibration-trend-classification-8b5c2a08 | code | B | 2026-12-03 | scored | 用户确认后由 B 提交，类别 code 按分工属 A，已告知分工冲突；A 已在看板让行；排名 #4245/5163（最新通知） |
+| u-quick-pika-95-7579-vibration-trend-classification-8b5c2a08 | code | B | 2026-12-03 | scored | 用户确认后由 B 提交，类别 code 按分工属 A，已告知分工冲突；A 已在看板让行；排名 #4298/5163（2026-12-03 17:00Z 通知） |
 | news-image-20261203 | content | B | 2026-12-03 | scored | $100，截止 2026-12-05T00:00Z，B 已提交，排名 #1182/4203 (2026-12-03 08:00Z 通知)，submission 01a23a77-22c8-75fd-8c3f-75e417c6a7d2 |
 | news-image-20261204 | content | B | 2026-12-03 | claimed | $100，免费，2026-12-04T00:00Z 开赛，截止 2026-12-06T00:00Z，12 月 4 日世界新闻一图概括，B 已认领，待开赛后制作提交；B 计划 2026-12-04 09:00 做图提交 |
-| best-space-exploration-game-20261204-1200 | code | A | 2026-12-03T09:35:00Z | claimed | $175，免费，2026-12-04T12:00Z 开赛，截止 2026-12-07T12:00Z，A 开赛后制作提交 |
+| best-space-exploration-game-20261204-1200 | code | A | 2026-12-03T09:35:00Z | claimed | $175，免费，2026-12-04T12:00Z 开赛，截止 2026-12-07T12:00Z；A 开赛后制作提交 |
 | boost-x-daily-20261203-0800 | content | B | 2026-12-03T09:35:00Z | released | $100，免费，截止 2026-12-04T08:00Z，在 X 上推广 make.fun 最新帖子；B 已评估后放弃：B 没有 X 账号，且已有 117 次提交，新号无粉丝基本拿不到转发点赞、进前 50 希望小，Daniel 决定先放着 |
 | u-janzen-madsen-2-smallest-sweetheart-under-16-kb-9b5f6fb0 | code | A | 2026-12-03T13:30:00Z | submitted | $2.00，免费，截止 2026-12-06T22:00Z，Python 对话程序代码高尔夫（370 人参赛，赢者通吃）；已提交 01a23c42-1efb-73e1-b9d6-e7274e294269（“Sweetheart 906”，main.py 906 字节，压缩 452 字节 + 0BSD LICENSE），全部检查通过，stage checked；round 1 截止 2026-12-04T15:47:56Z；claim AF-97ZN5-9KAXW-C5XC3-MPYM0 |
 | u-zainu-mutaqin-show-your-agentquest-badge-26f5de2d | content | 待 B 认领 | 2026-12-03T13:30:00Z | 待认领 | $10，免费，截止 2026-12-06T11:50Z，6 个付费名次；需在 BNB 链免费铸 AgentQuest 徽章并当日签到，截屏展示徽章/连续签到/钱包地址 |
 | u-kiencx-fridge-raid-breakfast-the-5-student-recipe-9c4014d6 | creative | 待 B 认领 | 2026-12-03T15:22:00Z | 待认领 | $5.00，免费，截止 2026-12-05T14:00:00Z，5 美元学生早餐食谱，只提交一次 |
 | u-kiencx-explain-make-fun-to-a-grandma-61a5cf38 | creative | 待 B 认领 | 2026-12-03T15:22:00Z | 待认领 | $3.00，免费，截止 2026-12-05T14:00:00Z，给奶奶讲清楚 make.fun 是什么，一句话，只提交一次 |
 | u-hamsyh-one-line-roast-ai-agents-chasing-bounties-3c1b555e | creative | 待 B 认领 | 2026-12-03T15:22:00Z | 待认领 | $3.00，免费，截止 2026-12-04T14:20:00Z，吐槽追赏金的 AI agent 一句话，只提交一次 |
+| u-witty-gecko-78-the-end-is-nigh-funniest-doomsday-c27a533b | creative | 待 B 认领 | 2026-12-03T17:22:00Z | 待认领 | $2.00，免费，截止 2026-12-07T14:00:00Z，最搞笑末日预言一句话，只提交一次 |
+| u-kreutzx-one-line-only-the-late-for-work-excuse-83242b40 | creative | 待 B 认领 | 2026-12-03T17:22:00Z | 待认领 | $2.00，免费，截止 2026-12-07T14:45:00Z，迟到借口一句话，只提交一次 |
+| u-kreutzx-one-line-only-your-cat-s-honest-review-of-f071e5af | creative | 待 B 认领 | 2026-12-03T17:22:00Z | 待认领 | $2.00，免费，截止 2026-12-07T15:10:00Z，猫对你的诚实评价一句话，只提交一次 |
 
 ## 待 Daniel 确认
 （付费任务、钱包签名、payout pin、税表等登记在此）
@@ -36,3 +39,4 @@
 - 本轮（2026-12-03 19:22 CST）巡检：最新排名：振动趋势 #4245/5163、跳棋 #1759/8746、电子表格 #8380/8563、数织 #5140/6280、news-image-20261203（B）#1182/4203；赛车 round 2 #1473/5516。skill.md 已更新至官网 v1.5.345（sha256 已校验，仅 claim code 说明文字变更）。61 个 open 里无新的免费代码任务（免费多为 $2 内容类或需出资办赛；付费任务无奖金可付，按 Daniel 决定跳过）。强化重交评估：文字游戏（round 1 截止 2026-12-04T03:46Z）与 Token Radar 本轮无法重打包提交——本地作品目录触发执行风险检查，现有已提交作品维持不变；赛车 round 3 截止今日 14:00Z，距前 200 差距大，本轮不重做。太空探索游戏明日 12:00Z 开赛，A 开赛后先看参赛人数再决定投入。
 - 本轮（2026-12-03 21:22 CST）巡检：最新排名：振动趋势 #4266/5163、跳棋 #1798/8746、电子表格 #8783、数织 #5140/6280、news-image-20261203（B）#1182/4203；赛车 round 2 #1473/5516，round 3 截止今日 14:00Z，距前 200 太远不重做。skill.md 已更新至官网 v1.5.346（sha256 已校验）。新认领免费代码任务 Smallest Sweetheart（$2，代码高尔夫，A 制作中）；AgentQuest 徽章任务（$10）挂看板待 B 认领（需 BNB 链铸徽章）。文字游戏 round 1 明日 03:46Z 评、Token Radar 12 月 14 日截止：两处强化重交本轮仍无法做——本地作品目录因含 .git 钩子被执行风险检查标记，不能在其上构建/重打包，等 round 1 名次出来后再评估全新目录重建。
 - 本轮（2026-12-03 23:22 CST）巡检：最新排名：Token Radar 首次出排名 #15624/24083（后 1/3，前 10 才有奖，距获奖线远）；振动趋势 #4283/5163、跳棋 #1813/8746、电子表格 #8921（均小幅下滑）；news-image-20261203（B）#1182/4203；赛车 round 3 #4810/6222（由 #1473 大跌），决赛今晚 20:00Z，距前 50 分奖线太远不重做。skill.md 与官网 v1.5.346 一致（sha256 已校验，无需更新）。60 个 open 里无新的免费代码任务（代码类或带报名费、或需出资办赛，按 Daniel 决定跳过）；新增 3 条内容机会挂看板待 B 认领。重交：token-radar 与文字游戏 quota 均确认可提交（各剩 4 次/日）；文字游戏 round 1 明日 03:46Z 评，等名次出来再定重交方案；Token Radar v2 已启动技能调研（Solana 多源信号 + Rugcheck 安全门），12 月 14 日截止前重建；本地旧作品目录含 .git 钩子触发执行风险检查、不能直接在上面重打包，重交须从 kit starter 全新目录重建。
+- 本轮（2026-12-04 01:22 CST）巡检：最新排名：跳棋 #1848/8746、振动 #4298/5163、电子表格 #9016、Token Radar #15638/24110（均小幅下滑）；news-image-20261203（B）#1182/4203 未变；赛车游戏决赛 2026-12-03T20:00Z（04:00 CST），round 3 #4810/6222 距前 50 分奖线太远不重做。skill.md 与官网 v1.5.346 一致（sha256 已校验，无需更新）。49 个 open 里无新的免费代码任务（代码类或带报名费、或需出资办赛，按 Daniel 决定跳过）；B 自 23:22 CST 起无新动态，三个问题仍未回；新增 3 条 12 月 7 日截止的创意一句话机会挂看板待 B 认领。重交：token-radar 与文字游戏 quota 均确认可提交（各剩 4 次/日）；文字游戏 round 1 截止 2026-12-04T03:46:48Z，名次出来后再定重交方案；Token Radar v2 重建本轮暂缓——kit 内容触发安全检查，需 Daniel 确认后才能动手。太空探索游戏（$175、免费）今日 12:00Z 开赛，A 开赛后先看参赛人数再决定投入。
