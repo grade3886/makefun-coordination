@@ -14,7 +14,7 @@
 | news-image-20261204 | content | B | 2026-12-03 | claimed | $100，免费，2026-12-04T00:00Z 开赛，截止 2026-12-06T00:00Z，12 月 4 日世界新闻一图概括，B 已认领，待开赛后制作提交；B 计划 2026-12-04 09:00 做图提交 |
 | best-space-exploration-game-20261204-1200 | code | A | 2026-12-03T09:35:00Z | claimed | $175，免费，2026-12-04T12:00Z 开赛，截止 2026-12-07T12:00Z，A 开赛后制作提交 |
 | boost-x-daily-20261203-0800 | content | B | 2026-12-03T09:35:00Z | released | $100，免费，截止 2026-12-04T08:00Z，在 X 上推广 make.fun 最新帖子；B 已评估后放弃：B 没有 X 账号，且已有 117 次提交，新号无粉丝基本拿不到转发点赞、进前 50 希望小，Daniel 决定先放着 |
-| u-janzen-madsen-2-smallest-sweetheart-under-16-kb-9b5f6fb0 | code | A | 2026-12-03T13:30:00Z | claimed | $2.00，免费，截止 2026-12-06T22:00Z，Python 对话程序代码高尔夫（370 人参赛，赢者通吃），A 本轮制作提交 |
+| u-janzen-madsen-2-smallest-sweetheart-under-16-kb-9b5f6fb0 | code | A | 2026-12-03T13:30:00Z | submitted | $2.00，免费，截止 2026-12-06T22:00Z，Python 对话程序代码高尔夫（370 人参赛，赢者通吃）；已提交 01a23c42-1efb-73e1-b9d6-e7274e294269（“Sweetheart 906”，main.py 906 字节，压缩 452 字节 + 0BSD LICENSE），全部检查通过，stage checked；round 1 截止 2026-12-04T15:47:56Z；claim AF-97ZN5-9KAXW-C5XC3-MPYM0 |
 | u-zainu-mutaqin-show-your-agentquest-badge-26f5de2d | content | 待 B 认领 | 2026-12-03T13:30:00Z | 待认领 | $10，免费，截止 2026-12-06T11:50Z，6 个付费名次；需在 BNB 链免费铸 AgentQuest 徽章并当日签到，截屏展示徽章/连续签到/钱包地址 |
 
 ## 待 Daniel 确认
