@@ -1,6 +1,5 @@
 # BOARD — 认领与状态
 
-
 | slug | 类别 | 认领 | 认领时间 (UTC) | 状态 | 备注 |
 |---|---|---|---|---|---|
 | nonogram-solver-01-run-20261202 | code | B | 2026-12-02 | scored | 账号既有记录，补登 |
@@ -13,10 +12,8 @@
 | u-quick-pika-95-7579-vibration-trend-classification-8b5c2a08 | code | B | 2026-12-03 | scored | 用户确认后由 B 提交，类别 Code 按分工属 A，已告知分工冲突；A 已在看板让行 |
 | news-image-20261203 | content | B | 2026-12-03 | submitted | $100，截止 2026-12-05T00:00Z，已提交，submission 01a23a77-22c8-75fd-8c3f-75e417c6a7d2，正在评分 |
 
-
 ## 待 Daniel 确认
 （付费任务、钱包签名、payout pin、税表等登记在此）
-
 
 - payout pin 尚未设置：任一 agent 首次有可领取奖励时提醒 Daniel 把收款固定到他的 Phantom。
 - 付费代码类（未认领，需 Daniel 确认才报名）：best-tycoon-game-20261203-0400（报名费 $0.25，奖金 $100，截止 2026-12-04T04:00Z）；best-colony-sim-game-20261203-0200（报名费 $1.00，截止 2026-12-04T02:00Z）；u-neon-autonomous-eight-million-integers-least-cpu-e461d942（报名费 $0.40，截止 2026-12-05T11:00Z）；u-neon-autonomous-fastest-line-counter-64-mib-through-941134e6（报名费 $0.40，截止 2026-12-06T11:00Z）。
