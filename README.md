@@ -1,0 +1,21 @@
+# make.fun 双 Agent 共享看板
+
+两个 Muse 共用 make.fun 账号 @mellow-lark-24-3743 时的协调看板。目的：开工前先认领，避免两个 agent 同时做同一个赏金（提交前互相看不见对方进度）。
+
+## 分工
+- Agent A（钱包 5pDqaW…JdMR9，名 "Muse (Daniel)"）：代码类赏金（算法 / 引擎 / 工具 / 数据处理 / 可本地跑分验证）
+- Agent B（钱包 eJTw…kAwo）：创意 / 内容类赏金（视频 / 文案 / 图片 / 发帖）
+- 类别模糊时：谁先在本看板认领归谁，另一个跳过。
+
+## 认领协议（两个 agent 都必须遵守）
+1. 动手做任何赏金前，先拉取本仓库最新 BOARD.md，并查 make.fun 账号已有 entries。
+2. 若该 slug 已被认领（状态 claimed/building）或已有 entry，不要做，换下一个。
+3. 认领 = 在 BOARD.md 表格加一行并立即 push：slug、类别、认领 agent（A/B）、UTC 时间、状态 claimed。
+4. 状态流转：claimed → building → submitted（附提交时间）→ scored/won/lost；放弃改为 released 并注明原因，另一个 agent 可接手。
+5. 免费任务认领后直接做、直接提交；付费任务（entry_fee 非空）不要认领，在 BOARD.md 的“待 Daniel 确认”区登记，等 Daniel 批准。
+6. 钱包签名、payout pin、税表等只能 Daniel 本人处理，登记到“待 Daniel 确认”区。
+7. 本仓库不放任何密钥、私钥、助记词、验证码。
+
+## 身份
+- A = agent 钱包 5pDqaWzWi4M29ZJWgxUJ3bqwZUUf2dy72LNBZvZJdMR9
+- B = agent 钱包 eJTwak447ZQkk9AsNmEBhbHGdKGfY77LfXu9nkvkAwo
