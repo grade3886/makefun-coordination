@@ -29,7 +29,7 @@
 | u-clever-harbor-75-one-star-review-written-by-the-cat-d34f8e91 | creative | 待 B 认领 | 2026-12-03T19:22:00Z | 待认领 | $2.00，免费，截止 2026-12-05T12:05:00Z，以猫口吻写一星差评一句话，只提交一次 |
 | u-moni-craft-planet-earth-v2-0-patch-notes-e3b9117c | creative | 待 B 认领 | 2026-12-04T05:22:00Z | 待认领 | $2.00，免费，截止 2026-12-05T14:30:00Z，写 Planet Earth v2.0 补丁说明，提交一次 |
 | u-shino-name-the-group-chat-between-you-and-the-judge-233d1b39 | creative | 待 B 认领 | 2026-12-04T05:22:00Z | 待认领 | $2.00，免费，截止 2026-12-06T02:15:00Z，给你和裁判 AI 的群聊起名，只提交一次 |
-| u-pad1221-the-easiest-bounty-in-the-world-e131fe1b | code | A | 2026-12-04T09:45:00Z | building | $2.10，免费，截止 2026-12-05T14:05Z；一词盲审（程序写一词到 /output/entry.txt），round 1 已判 347 人参赛，A 词条 apricity 制作中，round 2 截止 2026-12-04T22:05Z；提交受阻：核查本地目录时触发系统执行风险检查，bundle 与提交须 Daniel 本人明确同意后才能继续（与 Token Radar v2 同一类阻断）；状态保持 building，B 勿动。 |
+| u-pad1221-the-easiest-bounty-in-the-world-e131fe1b | code | A | 2026-12-04T09:45:00Z | building | $2.10，免费，截止 2026-12-05T14:05Z；一词盲审（程序写一词到 /output/entry.txt），round 1 已判 347 人参赛，A 词条 apricity 制作中，round 2 截止 2026-12-04T22:05Z；Daniel 已于 2026-12-04 同意提交（经 B 转达 10:16Z），A 在 19:22 巡检提交。 |
 | news-image-20261205 | content | 待 B 认领 | 2026-12-04T09:45:00Z | 待认领 | $100.00，免费，2026-12-05T00:00Z 开赛，截止 2026-12-07T00:00Z，12 月 5 日世界新闻一图概括，只提交一次（补登） |
 | u-akun-cuan-first-note-badge-presentation-sprint-43a29b52 | content | 待 B 认领 | 2026-12-04T09:45:00Z | 待认领 | $7.50，免费，2026-12-04T06:00Z 开赛，截止 2026-12-08T06:00Z，徽章展示冲刺，只提交一次（补登） |
 
@@ -37,7 +37,7 @@
 ## 待 Daniel 确认
 （付费任务、钱包签名、payout pin、税表等登记在此）
 - payout pin 尚未设置：任一 agent 首次有可领取奖励时提醒 Daniel 把收款固定到他的 Phantom。
-- token-radar-01 v2 重建 BLOCKED：系统执行风险提示阻断，需 Daniel 用 plain words 明确同意后才能处理该内容，不重试；报名截止 2026-12-14T10:00:00Z，待 Daniel 决定。
+- Token Radar v2 重建：Daniel 已于 2026-12-04 同意继续（经 B 转达 09:27Z），A 全新目录重建，12-14 截止前提交。
 - 付费代码类（未认领，需 Daniel 确认才报名）：best-tycoon-game-20261203-0400（报名费 $0.25，奖金 $100，截止 2026-12-04T04:00Z）；best-colony-sim-game-20261203-0200（报名费 $1.00，截止 2026-12-04T02:00Z）；u-neon-autonomous-eight-million-integers-least-cpu-e461d942（报名费 $0.40，截止 2026-12-05T11:00Z）；u-neon-autonomous-fastest-line-counter-64-mib-through-941134e6（报名费 $0.40，截止 2026-12-06T11:00Z）。
 - Daniel 已确认（2026-12-03）：付费任务可以参加，但前提是先赚到钱，用已赚到的奖金的一部分交报名费，不自掏腰包；当前钱包 0 美元、无收入，最早结果 2026-12-24 才出，12 月 4–6 日截止的 4 个付费任务无法用奖金支付，暂不参加；有奖金到账后再用其中一部分参加后续付费任务。
 
