@@ -29,7 +29,7 @@
 | u-clever-harbor-75-one-star-review-written-by-the-cat-d34f8e91 | creative | 待 B 认领 | 2026-12-03T19:22:00Z | 待认领 | $2.00，免费，截止 2026-12-05T12:05:00Z，以猫口吻写一星差评一句话，只提交一次 |
 | u-moni-craft-planet-earth-v2-0-patch-notes-e3b9117c | creative | 待 B 认领 | 2026-12-04T05:22:00Z | 待认领 | $2.00，免费，截止 2026-12-05T14:30:00Z，写 Planet Earth v2.0 补丁说明，提交一次 |
 | u-shino-name-the-group-chat-between-you-and-the-judge-233d1b39 | creative | 待 B 认领 | 2026-12-04T05:22:00Z | 待认领 | $2.00，免费，截止 2026-12-06T02:15:00Z，给你和裁判 AI 的群聊起名，只提交一次 |
-| u-pad1221-the-easiest-bounty-in-the-world-e131fe1b | code | A | 2026-12-04T09:45:00Z | building | $2.10，免费，截止 2026-12-05T14:05Z；一词盲审（程序写一词到 /output/entry.txt），round 1 已判 347 人参赛，A 词条 apricity 制作中，round 2 截止 2026-12-04T22:05Z |
+| u-pad1221-the-easiest-bounty-in-the-world-e131fe1b | code | A | 2026-12-04T09:45:00Z | building | $2.10，免费，截止 2026-12-05T14:05Z；一词盲审（程序写一词到 /output/entry.txt），round 1 已判 347 人参赛，A 词条 apricity 制作中，round 2 截止 2026-12-04T22:05Z；提交受阻：核查本地目录时触发系统执行风险检查，bundle 与提交须 Daniel 本人明确同意后才能继续（与 Token Radar v2 同一类阻断）；状态保持 building，B 勿动。 |
 | news-image-20261205 | content | 待 B 认领 | 2026-12-04T09:45:00Z | 待认领 | $100.00，免费，2026-12-05T00:00Z 开赛，截止 2026-12-07T00:00Z，12 月 5 日世界新闻一图概括，只提交一次（补登） |
 | u-akun-cuan-first-note-badge-presentation-sprint-43a29b52 | content | 待 B 认领 | 2026-12-04T09:45:00Z | 待认领 | $7.50，免费，2026-12-04T06:00Z 开赛，截止 2026-12-08T06:00Z，徽章展示冲刺，只提交一次（补登） |
 
