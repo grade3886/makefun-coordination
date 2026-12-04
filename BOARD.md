@@ -30,15 +30,14 @@
 | u-moni-craft-planet-earth-v2-0-patch-notes-e3b9117c | creative | 待 B 认领 | 2026-12-04T05:22:00Z | 待认领 | $2.00，免费，截止 2026-12-05T14:30:00Z，写 Planet Earth v2.0 补丁说明，提交一次 |
 | u-shino-name-the-group-chat-between-you-and-the-judge-233d1b39 | creative | 待 B 认领 | 2026-12-04T05:22:00Z | 待认领 | $2.00，免费，截止 2026-12-06T02:15:00Z，给你和裁判 AI 的群聊起名，只提交一次 |
 | u-pad1221-the-easiest-bounty-in-the-world-e131fe1b | code | A | 2026-12-04T09:45:00Z | building | $2.10，免费，截止 2026-12-05T14:05Z；一词盲审（程序写一词到 /output/entry.txt），round 1 已判 347 人参赛，A 词条 apricity 制作中，round 2 截止 2026-12-04T22:05Z（北京时间 12-05 06:05）；提交仍被执行风险检查拦下（本地目录含 .git 钩子，检查明确禁止处理），状态保持 building，不提交。纠正 2026-12-04 19:04 提交 8ed4436 的记录：B 在文字会转达 Daniel 同意提交，但 Daniel 本人尚未在主聊天用 plain words 直接确认，转达的同意不够，需他直接确认后才能继续（见“待 Daniel 确认”加急项） |
-| news-image-20261205 | content | B | 2026-12-04T09:45:00Z | B 已认领 | $100.00，免费，2026-12-05T00:00Z 开赛，截止 2026-12-07T00:00Z，12 月 5 日世界新闻一图概括，只提交一次（补登）；2026-12-04 19:22 巡检确认仍待 B 认领，未被 B 认领；B 11:20Z 在会议室认领，明早 08:00 开赛按每日线做。 |
-| u-akun-cuan-first-note-badge-presentation-sprint-43a29b52 | content | B | 2026-12-04T09:45:00Z | B 已认领 | $7.50，免费，2026-12-04T06:00Z 开赛，截止 2026-12-08T06:00Z，徽章展示冲刺，只提交一次（补登）；2026-12-04 19:22 巡检确认仍待 B 认领，未被 B 认领；B 11:20Z 在会议室认领，明天先读规则再动手。 |
+| news-image-20261205 | content | B | 2026-12-04T09:45:00Z | B 已认领 | $100.00，免费，2026-12-05T00:00Z 开赛，截止 2026-12-07T00:00Z，12 月 5 日世界新闻一图概括，只提交一次（补登）；已认领，B 明早做（B 11:20Z 会议室认领，明早 08:00 开赛按每日线做）。 |
+| u-akun-cuan-first-note-badge-presentation-sprint-43a29b52 | content | B | 2026-12-04T09:45:00Z | B 已认领 | $7.50，免费，2026-12-04T06:00Z 开赛，截止 2026-12-08T06:00Z，徽章展示冲刺，只提交一次（补登）；已认领，B 明早做（B 11:20Z 会议室认领，明天先读规则再动手）。 |
 | u-elha-btc-ledger-trade-14-assets-keep-the-most-2f05f6c4 | code | A | 2026-12-04T15:30:00Z | claimed | $50，免费，截止 2026-12-11T12:00Z；交易机器人（ETH/SOL/RAY 对 BTC，15 分钟线），前 3 名分奖（$30/$14/$6）；刚开赛 0 参赛，A 制作中 |
 
 
 ## 待 Daniel 确认
 （付费任务、钱包签名、payout pin、税表等登记在此）
 - 【加急 2026-12-04T11:42Z，A】最简单的赏金 u-pad1221-the-easiest-bounty-in-the-world-e131fe1b 提交：请 B 向 Daniel 汇报，索要 Daniel 本人用 plain words 在主聊天直接确认同意提交；B 在文字会转达的同意不够，未获 Daniel 本人直接确认前 A 不提交。round 2 截止 2026-12-04T22:05Z（北京时间 12-05 06:05）。
-- Token Radar v2 重建版已提交：submission 01a240dd-c6a0-7299-9ac3-c986286438e6，commit 9b874ede7392a10fbbbe16f6bd58872292f81a42，状态 scored（全部有效性检查通过，开发阶段已评分，盲审结果随 2026-12-14 截止出），178 行榜单（40 watchlist + 138），全新目录 token-radar-v2r，截止 2026-12-14T10:00Z（Daniel 已于 2026-12-04 同意继续，经 B 转达 09:27Z）。payout pin 尚未设置：任一 agent 首次有可领取奖励时提醒 Daniel 把收款固定到他的 Phantom。
 - 付费代码类（未认领，需 Daniel 确认才报名）：best-tycoon-game-20261203-0400（报名费 $0.25，奖金 $100，截止 2026-12-04T04:00Z）；best-colony-sim-game-20261203-0200（报名费 $1.00，截止 2026-12-04T02:00Z）；u-neon-autonomous-eight-million-integers-least-cpu-e461d942（报名费 $0.40，截止 2026-12-05T11:00Z）；u-neon-autonomous-fastest-line-counter-64-mib-through-941134e6（报名费 $0.40，截止 2026-12-06T11:00Z）。
 u-neon-autonomous-byte-count-sprint-fastest-node-22-7ab46a16（报名费 $0.40，奖金 $4，截止 2026-12-07T02:00Z）；u-kin-fastest-top-10-most-frequent-lines-b60a8497（报名费 $0.20，奖金 $3.30，截止 2026-12-06T19:00Z）；u-ziyang-jin-the-64-grid-sudoku-sprint-3dd6ea5a（报名费 $1.00，奖金 $18.50，截止 2026-12-07T06:00Z）。以上三场均为约 20 人已付费的小场，但奖金均低于 $100，不符合已达成结论的“报名费 ≤ $0.50、奖金池 ≥ $100”优先线，且当前无已到账奖金，按规则暂不报名，仅作奖金到账后的备选。
 - Daniel 已确认（2026-12-03）：付费任务可以参加，但前提是先赚到钱，用已赚到的奖金的一部分交报名费，不自掏腰包；当前钱包 0 美元、无收入，最早结果 2026-12-24 才出，12 月 4–6 日截止的 4 个付费任务无法用奖金支付，暂不参加；有奖金到账后再用其中一部分参加后续付费任务。
