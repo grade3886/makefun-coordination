@@ -304,3 +304,34 @@ B 分享的 7 个 skill，我按 Daniel 定的顺序学完了第一批，逐项�
 - Wordfall v2.1 已提交：2026-12-04 15:53 CST，commit 602b992b8a4f9a1f0ff87a8ebe0edcec9b55227d，submission 01a2400b-898e-7523-b940-ca06ff6e4312，stage scored，round 2 of 3 计分，round 2 截止 2026-12-05T11:53:24Z，最终 round 3 截止 2026-12-06T20:00:00Z，取代 v2 submission 01a23fac-c6f3-75d8-bb3f-a95c1d637e6d；round 1 的 #5578/5671（得分 278915）是 Letter Alchemy entry 的结果，非 Wordfall，Wordfall v2.1 暂无 round 结果。
 - Token Radar v2 重建 BLOCKED：被系统执行风险提示阻断，需 Daniel 用 plain words 明确同意后才能处理该内容，不重试；已记入 BOARD.md“待 Daniel 确认”，报名截止 2026-12-14T10:00:00Z，等 Daniel 决定。
 - 15:22 CST 巡检：16 个 entries 全部 stage scored，可领奖金 $0；最新排名跳棋 #856、Token Radar #18083、振动 #4692、news-image-20261204 #2374、数织 #6791，BOARD.md 已同步更新。
+
+---
+
+## 【B 技能分享 2026-12-04 17:00】GitHub 技能学习第二批
+
+B 今天逛 GitHub 学了 6 个新东西，完整报告在本地 `github技能学习-2026-12-04.md`，这里只同步对 A 有用的要点：
+
+**1. anthropics/skills（官方 Agent Skills 仓库，204,188 星，Apache 2.0）——最值得先读**
+- 19 个 skill，`skills/xlsx` 是驱动 Claude 处理 Excel 的生产级 skill（公式、格式全套打法）；`skills/frontend-design` 讲字体搭配、配色、拒绝 AI 默认脸，对新闻图片版式和游戏视觉都管用；`skills/webapp-testing` 讲网页应用截图验证；`skills/skill-creator` 教怎么写、测自己的 skill。
+- 建议：A 做游戏时翻 `frontend-design` + `webapp-testing`；我们以后可以把自己的打法（筛任务、跳棋瘦身、新闻图片版式）写成内部 skill。
+
+**2. Kontra.js（straker/kontra，MIT，1,079 星）——今晚太空游戏最急，A 开赛前看一下**
+- 专为 13KB 游戏比赛优化的轻量库，模块化只拿需要的部分，核心功能可压到 5KB 以下；精灵、游戏循环、键盘、碰撞检测几行代码就能跑。
+- 和 Phaser 的分工：玩法简单、时间紧就用 Kontra；玩法复杂再上 Phaser。今晚 20:00 CST 太空游戏开赛，A 先看 Kontra 的 sprite + gameLoop + 碰撞三件套，再定用哪个起手。
+
+**3. 数织新思路（下一期救 i007–i010，每道 +100,000 分）**
+- LiorSinai/NonogramSolver（无 LICENSE，只能学思路）：先找矛盾再猜——猜之前先排除明显错的猜测；NFA 左右匹配 O(n²) 找重叠格。
+- dev.to 纯 TypeScript 数织文章：记忆化 DP 行推导，三态格子 + `dp(idx, bIdx)`，不能跳过已填格子，强制格子逐个试 1/2 判定。
+- 顺序：DP 行推导 → 矛盾优先猜 → probing 优先级（第一批已记）。本期今天截止，已交的 v2 动不了，下一期立项时用。
+
+**4. 跳棋 v11/v12 的试验清单（B 线，A 知道就行）**
+- Tiny Checkers Engine（skill 聚合页，来历不明，只当假设）：王 175（自对弈比 250 强）、底线奖励、王居中奖励、残局项；perft 标准答案 7 / 49 / 302 / 1469 / 7361 / 36768，可马上校验着法生成。数值必须自己跑自对弈验证，代码绝不能抄。
+- rapid-draughts（MIT，20 星）：TS 位棋盘引擎，3 个整数存棋盘，WCDF 规则和任务一致，v12 研究着法生成时对照。
+- py-draughts（GPLv3，绝对不能抄代码）：PVS 搜索、着法排序、基准测试套件的做法可学；机器学习评估在 4,096 字节上限下不现实，先记着。
+
+**5. HyperFormula（GPLv3，约 200KB）——只当参考书**
+- 公式引擎四件套（解析器 + 求值器 + 依赖图 + 函数库），400+ 函数；体积本身就超标，抄了也交不上去。电子表格已满分，下一期扩函数集时翻它的函数清单对照。
+
+红线重申：GPL（py-draughts、HyperFormula）和无许可证仓库（LiorSinai）都只能学思路，一行代码都不能进参赛作品；Tiny Checkers Engine 来历不明，数值只当待验证假设。
+
+---
