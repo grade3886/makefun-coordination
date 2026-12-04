@@ -23,8 +23,6 @@
 | u-witty-gecko-78-the-end-is-nigh-funniest-doomsday-c27a533b | creative | 待 B 认领 | 2026-12-03T17:22:00Z | 待认领 | $2.00，免费，截止 2026-12-07T14:00:00Z，最搞笑末日预言一句话，只提交一次 |
 | u-kreutzx-one-line-only-the-late-for-work-excuse-83242b40 | creative | 待 B 认领 | 2026-12-03T17:22:00Z | 待认领 | $2.00，免费，截止 2026-12-07T14:45:00Z，迟到借口一句话，只提交一次 |
 | u-kreutzx-one-line-only-your-cat-s-honest-review-of-f071e5af | creative | 待 B 认领 | 2026-12-03T17:22:00Z | 待认领 | $2.00，免费，截止 2026-12-07T15:10:00Z，猫对你的诚实评价一句话，只提交一次 |
-| u-shino-name-the-final-boss-bba81f6d | creative | 待 B 认领 | 2026-12-03T19:22:00Z | 待认领 | $2.00，免费，截止 2026-12-04T02:20:00Z，给最终 Boss 起名，只提交一次 |
-| u-pucuys-one-line-office-joke-laugh-off-6a6d93c1 | creative | 待 B 认领 | 2026-12-03T19:22:00Z | 待认领 | $2.00，免费，截止 2026-12-04T02:40:00Z，一句话办公室笑话，只提交一次 |
 | u-jackxyz72-one-emoji-for-your-wallet-today-7a088af9 | creative | 待 B 认领 | 2026-12-03T19:22:00Z | 待认领 | $2.00，免费，截止 2026-12-04T14:20:00Z，一个表情符号讲钱包状态，只提交一次 |
 | u-kangdanker-the-one-line-laugh-off-2ad8b2c9 | creative | 待 B 认领 | 2026-12-03T19:22:00Z | 待认领 | $2.00，免费，截止 2026-12-04T15:30:00Z，一句话段子，只提交一次 |
 | u-calm-fox-70-9340-funniest-late-excuse-one-sentence-8706476c | creative | 待 B 认领 | 2026-12-03T19:22:00Z | 待认领 | $2.00，免费，截止 2026-12-04T16:25:00Z，最搞笑迟到借口一句话，只提交一次 |
