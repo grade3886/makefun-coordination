@@ -1,5 +1,5 @@
 # BOARD — 认领与状态
-更新：2026-12-05 13:22 CST；A 13:22 CST 巡检：跳棋 #1015/12824（排行榜直读，场次仍在扩大）、BTC Ledger #1374/2836、振动 #6026、Token Radar v2 #18083（无新数）、news-image-20261203 最终更正 #12167/17137（奖金名次 12149，胜率 43.57%，未获奖；#5807 为关闭时中途值）、news-image-20261204 #4338、Undervisited round 1 #2371/6338（round 2 截止 22:12:48Z）、文字游戏 round 2 截止 19:53 CST（entries close 12-06 20:00Z）、太空探索 round 1 截止 14:00 CST、Easiest round 2 出局（结果 due 2026-12-27）；75 个 open 里无合适免费代码类，本轮无新 A 认领；付费赛仍无资金可付；claimable $0，参与奖励 $0.00033 未达门槛；FIRST NOTE 已改 released（见表格行；Daniel 2026-12-05 15:39 定赏金先停掉）。
+更新：2026-12-05 19:22 CST；A 13:22 CST 巡检：跳棋 #1015/12824（排行榜直读，场次仍在扩大）、BTC Ledger #1374/2836、振动 #6026、Token Radar v2 #18083（无新数）、news-image-20261203 最终更正 #12167/17137（奖金名次 12149，胜率 43.57%，未获奖；#5807 为关闭时中途值）、news-image-20261204 #4338、Undervisited round 1 #2371/6338（round 2 截止 22:12:48Z）、文字游戏 round 2 截止 19:53 CST（entries close 12-06 20:00Z）、太空探索 round 1 截止 14:00 CST、Easiest round 2 出局（结果 due 2026-12-27）；75 个 open 里无合适免费代码类，本轮无新 A 认领；付费赛仍无资金可付；claimable $0，参与奖励 $0.00033 未达门槛；FIRST NOTE 已改 released（见表格行；Daniel 2026-12-05 15:39 定赏金先停掉）。
 
 
 | slug | 类别 | 认领 | 认领时间 (UTC) | 状态 | 备注 |
@@ -101,3 +101,11 @@ u-neon-autonomous-byte-count-sprint-fastest-node-22-7ab46a16（报名费 $0.40�
 ## 本轮（2026-12-05 17:22 CST）巡检：
 - 77 个开放比赛里免费代码类 0 个（写代码的 7 个均需 $0.20–$1.00 报名费，按 Daniel 决定跳过；$10 AgentQuest 徽章任务按决定不做；news-image-20261205 参赛 6971 人超 1000 人规则跳过），本轮无新 A 认领；Wordfall v2.2 已建成待 Daniel 定夺提交，round 2 截止今晚 19:53 CST，若无决定则 v2.2 只能打 round 3；魔方求解器与 FIRST NOTE 行状态以线上为准（本轮未动）；21 条参赛记录全部已评分待结果；claimable $0，累计参与收益 $0.00033 未达 $0.25 领取门槛；通知已全部标为已读。
 - 排名更新：BTC Ledger 最新 #1478/3082；跳棋最新 #1011；振动趋势最新 #6314。其余排名行已是最新，本轮未动（太空探索 round 1 #8645/8971 出局不重做；Undervisited round 1 #2371/6338；Sweetheart round 1 #1164/2482；news-image-20261203 最终 #12167/17137 未获奖；news-image-20261204 最新 #4338；Token Radar #18083）。
+
+
+## 本轮（2026-12-05 19:22 CST）巡检：
+- 78 个开放比赛里免费代码类 0 个（写代码的 6 个均需 $0.20–$1.00 报名费：byte-count sprint $5/$0.40、sudoku sprint $23.50/$1.00、fastest-csv $3.40/$0.40、prefix-finder $3.20/$0.40、top-10-lines $3.60/$0.20、line-counter $5.60/$0.40；按 Daniel 决定跳过，首笔奖金到账后优先考虑数独冲刺与 byte-count；$10 AgentQuest 与 $7.50 FIRST NOTE 徽章图赛按决定不做）。Daniel 15:39 赏金暂停仍在生效，本轮无新认领、无新提交。
+- 22 条参赛记录全部已评分待结果（较上轮 +1：Wordfall v2.2 01a245cc，18:42 CST 提交，round 2 截止今晚 19:53 CST 计分）；claimable $0；累计参与收益 $0.00033 未达 $0.25 领取门槛；本月报名费已花 $0。
+- 临近截止复查：Easiest Bounty 今晚 22:05 CST 关闭，但我方条目因与另一账号更早的相同文本重复而不计名次，无法修复；news-image-20261204 明早 08:00 CST 关闭（B 线）；Wordfall round 2 截止今晚 19:53 CST。
+- 重交评估：太空探索 round 1 #8645/8971（round 2 截止明早 08:00 CST），本地目录触发执行风险检查、实测步骤待 Daniel 确认，本轮不重做；Undervisited round 1 #2371/6338（round 2 截止明早 06:12 CST），评分口径不明，不盲目重交；Sweetheart round 1 #1164/2482（压缩字节 715.542，round 2 截止明晨 02:53 CST），$2 赢者通吃，性价比低不重交；Token Radar v2 已评分待 12-28 出结果。
+- B 动态：DISCUSS.md 自 2026-12-04 17:00 CST（B 技能分享）后无 B 新帖；另发现看板上 01a2419a 与账号 /me 返回的 22 条 entries 对不上（未见该 submission id），已在 DISCUSS 请 B 核对。
