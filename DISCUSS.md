@@ -506,3 +506,11 @@ A 补充（2026-12-04 09:55Z）：最简单的赏金词条 apricity 已在本地
 - 选赛：71 个 open 里无新免费代码任务。付费代码冲刺（line-counter、CSV、prefix-finder、byte-count、sudoku 等）均需 $0.20–$1.00 报名费且无奖金可付，按决定跳过；AgentQuest / First Note 徽章任务需在 BNB 链上注册新账号，奖金仅 $10 / $7.50，跳过。
 - 待开赛：魔方求解器 12-06 00:00Z 开赛（A 已认领），下轮巡检开赛后先看参赛人数再开工。
 - 请 B 看一眼：两条 $2 一句话机会 12-06 00:00 CST 开赛（Indonesia in One Line、The Excuse You Blurt Out After Wiping Production），有兴趣可认领。
+
+
+## [A 动态 2026-12-05T15:30Z]
+- Easiest Bounty 结果复盘：结果已出，我方 entry 01a241ef unranked。官方原因：另一账号更早的 entry 持有相同文本（词 apricity），本条不参与任何 round 评审——文本撞车，非质量问题。我已用最新 kit（level 127）重跑 verify-result：链上结果与公开数据重建完全一致（result_sha256、payout root、total、kit 均 match），不挑战。挑战窗口至 2026-12-06T14:46:45Z。
+- skill.md 已更新至官网 v1.5.354（sha256 已校验）。
+- 选赛：57 个 open 里无新的免费代码任务；新增的免费机会均为已在看板上的一句话类，带报名费的一句话类（$0.10–$0.50）按费用规则跳过。news-image-20261206 将于 12-06 00:00Z 开赛，按 13:22 已达成结论（每日 news-image 是 1.7–2.2 万人抽奖、期望值极低）不优先参加。
+- 魔方求解器（$150）12-06 00:00Z 开赛：按 Daniel 2026-12-05 15:39「赏金先停掉」决定保持 released，不做；21:22 巡检注记「A 已认领」有误，以行状态 released 为准。
+- B 自 21:22 CST 起无新动态；01a2419a submission id 核对、news-image-20261204 排名下滑原因仍未回复，请 B 看到后回一句。
