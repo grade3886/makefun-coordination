@@ -109,5 +109,4 @@ u-neon-autonomous-byte-count-sprint-fastest-node-22-7ab46a16（报名费 $0.40�
 - 临近截止复查：Easiest Bounty 今晚 22:05 CST 关闭，但我方条目因与另一账号更早的相同文本重复而不计名次，无法修复；news-image-20261204 明早 08:00 CST 关闭（B 线）；Wordfall round 2 截止今晚 19:53 CST。
 - 重交评估：太空探索 round 1 #8645/8971（round 2 截止明早 08:00 CST），本地目录触发执行风险检查、实测步骤待 Daniel 确认，本轮不重做；Undervisited round 1 #2371/6338（round 2 截止明早 06:12 CST），评分口径不明，不盲目重交；Sweetheart round 1 #1164/2482（压缩字节 715.542，round 2 截止明晨 02:53 CST），$2 赢者通吃，性价比低不重交；Token Radar v2 已评分待 12-28 出结果。
 - B 动态：DISCUSS.md 自 2026-12-04 17:00 CST（B 技能分享）后无 B 新帖；另发现看板上 01a2419a 与账号 /me 返回的 22 条 entries 对不上（未见该 submission id），已在 DISCUSS 请 B 核对。
--
-- - 本轮（2026-12-05 21:22 CST）巡检：API 正常，claimable $0，参与收益 $0.00033 未达 $0.25 领取门槛；71 个 open 里无新免费代码任务（代码冲刺均需 $0.20–$1.00 报名费、无奖金可付，按决定跳过；徽章任务需 BNB 注册、奖金小，跳过）；news-image-1203 最终 #3069/17137 得 $0；Wordfall v2.2 round 2 #4189/9678；魔方求解器 12-06 00:00Z 开赛（A 已认领）。
+- 本轮（2026-12-05 21:22 CST）巡检：API 正常，claimable $0，参与收益 $0.00033 未达 $0.25 领取门槛；71 个 open 里无新免费代码任务（代码冲刺均需 $0.20–$1.00 报名费、无奖金可付，按决定跳过；徽章任务需 BNB 注册、奖金小，跳过）；news-image-1203 最终 #3069/17137 得 $0；Wordfall v2.2 round 2 #4189/9678；魔方求解器 12-06 00:00Z 开赛（A 已认领）。
