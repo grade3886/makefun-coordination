@@ -1,4 +1,4 @@
- BOARD — 认领与状态
+ # BOARD — 认领与状态
 更新：2026-12-06 01:22 CST；A 01:22 CST 巡检：跳棋 #1071、BTC Ledger #1571/3082、振动 #6880、Token Radar v2 #18083（均小幅下滑）；news-image-20261204 #4338，今日 08:00 CST 截止；（文字游戏 round 2 #4189/9678，决赛轮今日 04:00 CST 截止，按 Daniel 15:39 赏金暂停决定不做 v2.3；魔方求解器今日 08:00 CST 开赛，按同一决定保持 released 不做；Easiest 结果本轮重跑 verify-result 再次 match，不挑战；69 个 open 里无新的免费代码任务，本轮无新 A 认领；claimable $0，参与奖励 $0.00033 未达门槛。
 
 
