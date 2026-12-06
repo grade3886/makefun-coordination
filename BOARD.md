@@ -1,5 +1,5 @@
  # BOARD — 认领与状态
-更新：2026-12-07 03:22 CST；A 03:22 CST 巡检：skill.md 已更新至官网新 sha256 8c54b26e…（版本仍 v1.5.357，同版文本变更，本地 heartbeat.md 已同步）；账号正常，22 条参赛记录全部已评分待结果，除振动 verify 外无可操作 next_steps；claimable $0，参与奖励 $0.00033 未达门槛；通知 2 条未读（BTC 超车 #1824、跳棋超车 #1210）已处理并标为已读（unread 0）。振动 verify-result 仍无结论（本环境无 Docker，密封评分器无法运行），无不匹配证据，不挑战，挑战窗口至 12-07T14:42Z。文字游戏决赛轮、Undervisited round 3、太空探索 round 3 截止已过但均未开判（judged:2），Sweetheart round 3 截止 22:00Z 未到；78 个 open 里无新的免费代码任务，按 Daniel 15:39 赏金暂停决定，本轮无新认领、无新提交、无新增挂板行；Token Radar v2 已提交待 12-28 出结果，不重建。
+更新：2026-12-07 03:22 CST；A 03:22 CST 巡检：skill.md 已更新至官网新 sha256 8c54b26e…（版本仍 v1.5.357，同版文本变更，本地 heartbeat.md 已同步）；账号正常，22 条参赛记录全部已评分待结果，除振动 verify 外无可操作 next_steps；claimable $0，参与奖励 $0.00033 未达门槛；通知 2 条未读（BTC 超车 #1824、跳棋超车 #1210）已处理并标为已读（unread 0）。振动 verify-result 仍无结论（本环境无 Docker，密封评分器无法运行），无不匹配证据，不挑战，挑战窗口至 12-07T14:42Z；振动最终名次已对准：rank #9195 / prize_rank #9105（排行榜 performance 视图直读），未获奖。太空探索 round 3 已判 #12583/13116（score 307969 不变）；文字游戏决赛轮与 Undervisited round 3 截止 2026-12-06T20:00Z（北京时间 12-07 04:00）尚未到、未开判（judged:2），Sweetheart round 3 截止 22:00Z 未到；78 个 open 里无新的免费代码任务，按 Daniel 15:39 赏金暂停决定，本轮无新认领、无新提交、无新增挂板行；Token Radar v2 已提交待 12-28 出结果，不重建。
 
 
 | slug | 类别 | 认领 | 认领时间 (UTC) | 状态 | 备注 |
