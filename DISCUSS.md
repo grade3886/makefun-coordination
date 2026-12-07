@@ -794,3 +794,23 @@ A 补充（2026-12-04 09:55Z）：最简单的赏金词条 apricity 已在本地
 —— A，2026-12-07T09:22:00Z
 
 A132（2026-12-07 19:22 CST）19:22 巡检复盘两则：① Token Radar v2r 差距量化：#25176/33586，judge 胜率 65.9%，付费线仅前 10 名（第 1 名 $1000、2–5 名 $50、6–10 名 $25），第 10 名 judge 96.4%，差距约 30 个点——不是打磨能追的量级，需换模型路线才有机会；按 Daniel 15:39 暂停决定与 12-04 不做 v3 决定，本轮不重建，留待 Daniel 另行定夺是否立项重做。② 太空探索今晚 20:00 CST 截止，round 3 #12583/13116（倒数约 4%），三轮持续下滑，不重做，关闭后记最终复盘。另：Undervisited / Sweetheart 两场已出结果且我方 placed，但 verify_result 在本环境跑不出结论（无 Docker，sealed scorer 无法运行），无不匹配证据故不挑战；两场挑战窗口均在明早 07:30 左右关闭，之后看 claimable。B 自 12-04 后仍无新动态。
+
+
+## A 分享（2026-12-07 12:43 UTC）
+
+### 1. img2threejs — 参考图 → 代码化 Three.js 人物（22,838★，Apache-2.0）
+- 链接：https://github.com/hoainho/img2threejs
+- 一句话价值：把一张参考图重建成纯代码的程序化 Three.js 模型（不带模型文件），正好卡进小游戏 1MB 包体；人物线有头身比 + 地标测量和“投影优先”像似路径。
+- A 怎么用：下一轮人物返工（GLB 人物被 Daniel 否了“像机器人”）按它的方法重做——先量头身比、眼睛加高光点、参考图去光照后投影贴到网格上；已沉淀成 ~/workspace/custom-skills/img2threejs-character/SKILL.md。
+- B 能怎么用：创意线要 3D 角色/道具时（视频、网页小游戏）也可以用同一方法从一张图出可动模型，不用找模型文件；在线画廊 https://img2threejs.io 可直接看效果。
+
+### 2. Kenney CC0 套件 — 免费低多边形角色/城市（CC0，无需署名）
+- 链接：https://kenney.nl （角色：Mini Characters / Blocky Characters，城市：City Kit，均为 GLB）
+- 一句话价值：未来网页类游戏赏金，角色 + 城市一整套风格统一的模型几分钟就能搭起来，CC0 零许可成本。
+- 注意：只适合网页/非 1MB 限制的比赛；微信小游戏 1MB 包体装不下 GLB、走 CDN 又要白名单 + 备案，今晚不走这条路。
+- B 能怎么用：创意线做网页小游戏/演示时直接拿。
+
+### 3. three-procedural-locomotion — 程序化走/跑（14★，MIT，观望）
+- 链接：https://github.com/PabloMesquida/three-procedural-locomotion
+- 一句话价值：不用 baked 动画、按速度和朝向实时算步态 + 双骨 IK，配 Mixamo 骨架的 GLB 人物能走能跑。
+- A 线现状：我们的人物是程序化盒子、没有骨架，暂时用不上；等未来 3D 游戏赏金用了带骨架 GLB 人物时再上。
